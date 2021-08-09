@@ -1,9 +1,6 @@
-Bienvenido al Wiki del proyecto CityShare
+Historias de Usuario:
 
-Integrantes del grupo:
 
-Daniel José Monsalve Guaracao
+Diagrama de clases:
 
-![](https://i.imgur.com/dlOoDwV.png)
-
-Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontifica Universidad Javeriana con experiencia en Java, C++, Python, Android Studio, Firebase y SQL.
+![](https://i.imgur.com/djapIw2.jpg)
