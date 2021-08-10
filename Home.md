@@ -7,7 +7,7 @@
 **Paula Juliana Rojas Naranjo**
 
 ![](https://imgur.com/PHattLH.jpg =250x250)
-
+<img src="https://imgur.com/PHattLH.jpg" width="48">
 
 
 **David Santiago Meneses Cifuentes**
