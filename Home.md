@@ -6,7 +6,7 @@
 
 **Paula Juliana Rojas Naranjo**
 
-![](https://imgur.com/PHattLH.jpg)
+![](https://imgur.com/PHattLH.jpg  | width=100)
 
 
 
