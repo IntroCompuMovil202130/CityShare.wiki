@@ -1,6 +1,6 @@
 Historias de Usuario:
 
-![](https://imgur.com/a/iuhkbXo.jpg)
+![](https://imgur.com/a/iuhkbXo)
 
 Diagrama de clases:
 
