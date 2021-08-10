@@ -6,13 +6,12 @@
 
 **Paula Juliana Rojas Naranjo**
 
-![](https://imgur.com/PHattLH.jpg =250x250)
-<img src="https://imgur.com/PHattLH.jpg" width="48">
+<img src="https://imgur.com/PHattLH.jpg" width="100">
 
 
 **David Santiago Meneses Cifuentes**
 
-![](https://imgur.com/MoiOkM8.jpeg)
+<img src="https://imgur.com/MoiOkM8.jpeg" width="100">
 
 Soy un estudiante de ingeniería de sistemas en 8vo semestre, me gusta pensar que todo lo que aprendo es un reto para el futuro y el presente. 
 
