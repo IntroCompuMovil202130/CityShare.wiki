@@ -1,6 +1,6 @@
 Historias de Usuario:
 
-![](https://imgur.com/VVGa98s)
+![](https://imgur.com/VVGa98s.jpg)
 
 Diagrama de clases:
 
