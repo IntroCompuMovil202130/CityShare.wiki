@@ -5,3 +5,7 @@
 ## Diagrama de clases:
 
 ![](https://i.imgur.com/djapIw2.jpg)
+
+## Mockups principales:
+
+https://www.figma.com/file/wxq71aazDfknx14a4XTekK/mockups?node-id=0%3A1
