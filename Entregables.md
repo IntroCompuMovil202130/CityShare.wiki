@@ -4,7 +4,7 @@
 
 ## Diagrama de clases:
 
-![](https://i.imgur.com/djapIw2.jpg)
+![](https://i.imgur.com/zxNj6tG.jpg)
 
 ## Mockups principales:
 
